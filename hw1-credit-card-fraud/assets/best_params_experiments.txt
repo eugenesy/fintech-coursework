@@ -1,0 +1,9 @@
+Experiment A: Full Data Best Parameters:
+LogisticRegression: {'tol': 0.01, 'solver': 'liblinear', 'penalty': 'l1', 'max_iter': 200, 'C': 1}
+RandomForest: {'n_estimators': 400, 'min_samples_split': 4, 'max_features': 'sqrt', 'max_depth': 30}
+SVM: {'kernel': 'linear', 'gamma': 'scale', 'degree': 2, 'C': 100}
+
+Experiment B: Undersampled Data Best Parameters:
+LogisticRegression: {'tol': 0.001, 'solver': 'liblinear', 'penalty': 'l2', 'max_iter': 300, 'C': 10}
+RandomForest: {'n_estimators': 400, 'min_samples_split': 4, 'max_features': 'sqrt', 'max_depth': 30}
+SVM: {'kernel': 'linear', 'gamma': 'scale', 'degree': 2, 'C': 100}
